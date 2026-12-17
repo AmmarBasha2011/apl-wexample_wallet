@@ -1,0 +1,20 @@
+{
+  "name": "wexample_wallet",
+  "package": "wexample-wallet",
+  "version": "1.0.0",
+  "title": "مكتبة wexample_wallet للغة APL",
+  "description": "مكتبة wexample_wallet للغة APL. كلمات عربية للغة APL تلف حزمة wexample_wallet.",
+  "entry": "wexample_wallet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wexample-wallet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wexample_wallet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wexample_wallet"
+}
